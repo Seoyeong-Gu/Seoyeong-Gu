@@ -45,6 +45,16 @@ Here are some ideas to get you started:
 
 ---
 
+## 📜 Certifications & Scores
+
+- ADsP (데이터분석준전문가)
+- SQLD (SQL개발자)
+- 컴퓨터활용능력 2급
+- TOEIC 920
+- OPIc IH
+
+---
+
 ## 🛠 Skills
 
 ### 💻 Languages
