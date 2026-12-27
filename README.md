@@ -70,7 +70,8 @@ Here are some ideas to get you started:
 ## 🚀 Projects
 
 **2026**
-- 캡스톤디자인프로젝트: RAG-driven Explainable Detection System for Secure Ticket Resale 'Safe Ticket' 개발
+- 캡스톤디자인프로젝트: RAG-driven Explainable Detection System for Secure Ticket Resale 'Safe Ticket' 개발 (프론트엔드 담당)
+- 정보관리연구소: 용어관계사전 DB 구축 사업
 
 **2025**
 - 성균관대학교 융합기초프로젝트 최우수상: 친환경적인 음식물 처리를 위한 미생물식 음식물 처리 키트
